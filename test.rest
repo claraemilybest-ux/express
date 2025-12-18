@@ -1,0 +1,14 @@
+### main page
+GET http://localhost:4000/
+
+### test post request to /user
+POST http://localhost:4000//user
+Content-Type: application/json
+
+{
+    "username": "testuser",
+    "email": "test@email.org"
+}
+
+### test apple pie route
+GET http://localhost:4000/applepie/15
